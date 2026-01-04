@@ -1,11 +1,4 @@
-# Environment variables
 .env
-.env*
+.env.*
 .env/*
-# Virtual environment
-env/
-venv/
-.venv/
-few
-.few
-few/
+/env/
